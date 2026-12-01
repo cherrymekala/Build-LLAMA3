@@ -21,8 +21,7 @@ Model config read from `params.json`: dim 4096, 32 layers, 32 query heads, 8 KV 
 
 ## Example
 
-Prompt: `the answer to the ultimate question of life, the universe, and everything is `
-→ the model's next token: `42`
+The notebook's default prompt is `the answer to the ultimate question of life, the universe, and everything is `; it runs the prompt through all 32 layers and decodes the most likely next token.
 
 ## Run it
 
